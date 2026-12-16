@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [MediaMarkt Product API](#mediamarkt-product-api) | `/v2/mediamarkt/product` | 2 | Read one MediaMarkt product by id or product URL, in the region you choose. You get price, currency, EAN, and availability. |
-| [MediaMarkt Search API](#mediamarkt-search-api) | `/v2/mediamarkt/search` | 2 | Search a MediaMarkt shop by keyword. Set region for Switzerland, Germany, Austria, and the other MediaMarktSaturn countries, then page the results. |
+| [MediaMarkt Product API](#mediamarkt-product-api) | `/v2/mediamarkt/product` | 200 | Read one MediaMarkt product by id or product URL, in the region you choose. You get price, currency, EAN, and availability. |
+| [MediaMarkt Search API](#mediamarkt-search-api) | `/v2/mediamarkt/search` | 200 | Search a MediaMarkt shop by keyword. Set region for Switzerland, Germany, Austria, and the other MediaMarktSaturn countries, then page the results. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one MediaMarkt product by id or product URL, in the region you choose. You get price, currency, EAN, and availability.
 
-`GET | POST https://api.piloterr.com/v2/mediamarkt/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/mediamarkt/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -211,7 +211,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search a MediaMarkt shop by keyword. Set region for Switzerland, Germany, Austria, and the other MediaMarktSaturn countries, then page the results.
 
-`GET | POST https://api.piloterr.com/v2/mediamarkt/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/mediamarkt/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -409,7 +409,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/mediamarkt/product` **2**, `/v2/mediamarkt/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/mediamarkt/product` **200**, `/v2/mediamarkt/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the MediaMarkt API return?
 
